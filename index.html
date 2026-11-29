@@ -372,16 +372,15 @@
  let scriptAttempts = 0;
  const loadScript = () => {
    const script = document.createElement('script');
-   script.src = assetURL('main.b238efb1250f.js'); script.crossOrigin = 'anonymous';
+   script.src = assetURL('main.5a0c095d97b6.js'); script.crossOrigin = 'anonymous';
    script.onload = () => { void waitForContent().then(() => { if (document.documentElement.hasAttribute('data-instinct-full-screen')) send('full-screen', null); send('ready', null); metric('ready'); if (!nativeHost) watchHeight(); }).catch(() => send('load-failed', null)); };
    script.onerror = () => { script.remove(); if (++scriptAttempts < 3) setTimeout(loadScript, 1000 * scriptAttempts); else send('load-failed', null); };
    document.body.append(script);
  };
  const preload = document.createElement('link');
- preload.rel = 'preload'; preload.as = 'script'; preload.crossOrigin = 'anonymous'; preload.href = assetURL('main.b238efb1250f.js');
+ preload.rel = 'preload'; preload.as = 'script'; preload.crossOrigin = 'anonymous'; preload.href = assetURL('main.5a0c095d97b6.js');
  document.head.append(preload);
  void loadStyles().then(loadScript).catch(() => send('load-failed', null));
  send('handshake', null);
  if (!nativeHost) send('modal-viewport', null);
-})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"69b7d488095946368e83628f5bebf8f1","r":1,"spa":2}' crossorigin="anonymous"></script>
-</body></html>
+})();</script></body></html>
