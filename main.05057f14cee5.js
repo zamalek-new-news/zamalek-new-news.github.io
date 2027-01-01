@@ -12909,7 +12909,7 @@ Please change the parent <Route path="${parentPath}"> to <Route path="${parentPa
       ] }) }),
       /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)(Fo, { label: "\u0627\u0644\u0623\u0642\u062F\u0645 \u0648\u0627\u0644\u062C\u062F\u064A\u062F \u0641\u064A \u0645\u0643\u0627\u0646 \u0648\u0627\u062D\u062F", heading: "\u0623\u0631\u0634\u064A\u0641 \u0627\u0644\u0623\u062E\u0628\u0627\u0631", children: [
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("div", { className: "zn-archive-tools", children: [
-          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Zc, { label: "\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0646\u0634\u0631", options: [{ value: "all", label: "\u0643\u0644 \u0627\u0644\u0623\u062E\u0628\u0627\u0631" }, ...archiveDates.map((date) => ({ value: date, label: date.replace(/\s*٢٠٢[67]/, "") }))], value: period, onChange: setPeriod }),
+          /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Zc, { label: "\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0646\u0634\u0631", options: [{ value: "all", label: "\u0643\u0644 \u0627\u0644\u0623\u062E\u0628\u0627\u0631" }, ...archiveDates.map((date) => ({ value: date, label: date.replace(/\s*٢٠٢[٦٧]$/, "") }))], value: period, onChange: setPeriod }),
           /* @__PURE__ */ (0, import_jsx_runtime27.jsx)(Kc, { label: "\u0627\u0628\u062D\u062B \u0641\u064A \u0627\u0644\u0639\u0646\u0627\u0648\u064A\u0646 \u0648\u0627\u0644\u062A\u0641\u0627\u0635\u064A\u0644", value: query, onChange: setQuery })
         ] }),
         /* @__PURE__ */ (0, import_jsx_runtime27.jsxs)("p", { className: "zn-archive-count", children: [
